@@ -125,3 +125,11 @@ text-decoration: none;
         grid-template-columns: 1fr;
     }
 }
+
+/* Footer */
+.footer {
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
